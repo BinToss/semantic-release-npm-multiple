@@ -598,14 +598,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@octokit/plugin-paginate-rest@npm:^14.0.0":
-  version: 14.0.0
-  resolution: "@octokit/plugin-paginate-rest@npm:14.0.0"
-  dependencies:
-    "@octokit/types": "npm:^16.0.0"
-  peerDependencies:
-    "@octokit/core": ">=6"
-  checksum: 10c0/841d79d4ccfe18fc809a4a67529b75c1dcdda13399bf4bf5b48ce7559c8b4b2cd422e3204bad4cbdea31c0cf0943521067415268e5bcfc615a3b813e058cad6b
+"@octokit/openapi-types@npm:^29.0.1":
+  version: 29.0.1
+  resolution: "@octokit/openapi-types@npm:29.0.1"
+  checksum: 10c0/1f1550a7877bb23584396a976d3f3b71c8496a86c135072050ff7ddfc0cd816804373ccc233bafab3a31a0178114e2599846cf54416f32f310712fc05699c5f7
   languageName: node
   linkType: hard
 
@@ -617,6 +613,17 @@ __metadata:
   peerDependencies:
     "@octokit/core": ">=6"
   checksum: 10c0/d88142538b0d1abe4549d86225ebbd2054e9a2c20f3603d4f332f54449bc5355a8edd931a34106b4b910d700c64dfacfd5a2b6b9c25f984372a7d8a71511bf57
+  languageName: node
+  linkType: hard
+
+"@octokit/plugin-paginate-rest@npm:^16.0.0":
+  version: 16.0.0
+  resolution: "@octokit/plugin-paginate-rest@npm:16.0.0"
+  dependencies:
+    "@octokit/types": "npm:^18.0.0"
+  peerDependencies:
+    "@octokit/core": ">=6"
+  checksum: 10c0/c1785b61ea2c2aede6f310ab120ae969991a9a79c53ddc759bc50f0e908b0fab2424ccee31b21fcb2e0814ca4f28d52365389b39afa9226385a3b92d2130ae28
   languageName: node
   linkType: hard
 
@@ -685,6 +692,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@octokit/types@npm:^18.0.0":
+  version: 18.0.0
+  resolution: "@octokit/types@npm:18.0.0"
+  dependencies:
+    "@octokit/openapi-types": "npm:^29.0.1"
+  checksum: 10c0/d7336d2a4176684820388a6c6cf5bc8249672fad1f81f641c6ac30d2da123c0475fb752d3b16edf7cd3715e8fb01d3765c0e2f7ed724a6fbf7f84a1becd04bb5
+  languageName: node
+  linkType: hard
+
 "@pnpm/config.env-replace@npm:^1.1.0":
   version: 1.1.0
   resolution: "@pnpm/config.env-replace@npm:1.1.0"
@@ -719,6 +735,24 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@semantic-release/commit-analyzer@npm:^14.0.0":
+  version: 14.0.0
+  resolution: "@semantic-release/commit-analyzer@npm:14.0.0"
+  dependencies:
+    conventional-changelog-angular: "npm:^9.0.0"
+    conventional-changelog-conventionalcommits: "npm:^10.0.0"
+    conventional-commits-filter: "npm:^6.0.0"
+    conventional-commits-parser: "npm:^7.0.0"
+    debug: "npm:^4.0.0"
+    import-from-esm: "npm:^2.0.0"
+    lodash-es: "npm:^4.17.21"
+    micromatch: "npm:^4.0.2"
+  peerDependencies:
+    "@semantic-release/core": ">=1.0.0"
+  checksum: 10c0/390e93a565c74506d6cbf9bcda99bb8770db6febd6f129dd200be96a49765fa258087c91032449aeabb8fbaf90c1b8aee781f1ed4de9536d7db908ed43e338b5
+  languageName: node
+  linkType: hard
+
 "@semantic-release/commit-analyzer@npm:^14.0.0-beta.4":
   version: 14.0.0-beta.4
   resolution: "@semantic-release/commit-analyzer@npm:14.0.0-beta.4"
@@ -737,9 +771,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@semantic-release/core@npm:^1.0.0-beta.13":
-  version: 1.0.0-beta.14
-  resolution: "@semantic-release/core@npm:1.0.0-beta.14"
+"@semantic-release/core@npm:^1.0.0":
+  version: 1.0.0
+  resolution: "@semantic-release/core@npm:1.0.0"
   dependencies:
     "@semantic-release/commit-analyzer": "npm:^14.0.0-beta.4"
     "@semantic-release/error": "npm:^4.0.0"
@@ -752,7 +786,7 @@ __metadata:
     get-stream: "npm:^6.0.0"
     git-log-parser: "npm:^1.2.0"
     hook-std: "npm:^4.0.0"
-    hosted-git-info: "npm:^9.0.0"
+    hosted-git-info: "npm:^10.0.0"
     import-from-esm: "npm:^2.0.0"
     lodash-es: "npm:^4.17.21"
     micromatch: "npm:^4.0.2"
@@ -762,7 +796,7 @@ __metadata:
     resolve-from: "npm:^5.0.0"
     semver: "npm:^7.3.2"
     signale: "npm:^1.2.1"
-  checksum: 10c0/b90da5bd3d8a05b114d4a6805d1e0f70c54b1d067c4695467e1b5d286dce49b700bbd95fd772e718ea626d9517d0f998e9e950d08a91aa6d3b534dd04a0b42d9
+  checksum: 10c0/ccf1da1fa9bef5b09cde5ea071382668cf216834cff4b18bc21bfd3c3cb8ceeec5be047feb87312a19386f3fb4cf3e73514eb70e394fa5031439f14420facf24
   languageName: node
   linkType: hard
 
@@ -770,33 +804,6 @@ __metadata:
   version: 4.0.0
   resolution: "@semantic-release/error@npm:4.0.0"
   checksum: 10c0/c97fcfbd341765f7c7430bdb32d5f04c61ee15c3eeec374823fbb157640ad03453f24e3a85241bddb29e193b69c6aab480e4d16e76adabb052c01bfbd1698c18
-  languageName: node
-  linkType: hard
-
-"@semantic-release/github@npm:^12.0.0":
-  version: 12.0.2
-  resolution: "@semantic-release/github@npm:12.0.2"
-  dependencies:
-    "@octokit/core": "npm:^7.0.0"
-    "@octokit/plugin-paginate-rest": "npm:^14.0.0"
-    "@octokit/plugin-retry": "npm:^8.0.0"
-    "@octokit/plugin-throttling": "npm:^11.0.0"
-    "@semantic-release/error": "npm:^4.0.0"
-    aggregate-error: "npm:^5.0.0"
-    debug: "npm:^4.3.4"
-    dir-glob: "npm:^3.0.1"
-    http-proxy-agent: "npm:^7.0.0"
-    https-proxy-agent: "npm:^7.0.0"
-    issue-parser: "npm:^7.0.0"
-    lodash-es: "npm:^4.17.21"
-    mime: "npm:^4.0.0"
-    p-filter: "npm:^4.0.0"
-    tinyglobby: "npm:^0.2.14"
-    undici: "npm:^7.0.0"
-    url-join: "npm:^5.0.0"
-  peerDependencies:
-    semantic-release: ">=24.1.0"
-  checksum: 10c0/aadb9f761d6041b455958627721e37aa7057d1f826f5115c3992f7bfc1830c06527cbff0b6b98d2c0505e8f96e60056e8aaa704c59287f8d9a01d62f6fdab796
   languageName: node
   linkType: hard
 
@@ -827,6 +834,33 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@semantic-release/github@npm:^13.0.0":
+  version: 13.0.2
+  resolution: "@semantic-release/github@npm:13.0.2"
+  dependencies:
+    "@octokit/core": "npm:^7.0.0"
+    "@octokit/plugin-paginate-rest": "npm:^16.0.0"
+    "@octokit/plugin-retry": "npm:^8.0.0"
+    "@octokit/plugin-throttling": "npm:^11.0.0"
+    "@semantic-release/error": "npm:^4.0.0"
+    aggregate-error: "npm:^5.0.0"
+    debug: "npm:^4.3.4"
+    dir-glob: "npm:^3.0.1"
+    http-proxy-agent: "npm:^9.0.0"
+    https-proxy-agent: "npm:^9.0.0"
+    issue-parser: "npm:^7.0.0"
+    lodash-es: "npm:^4.17.21"
+    mime: "npm:^4.0.0"
+    p-filter: "npm:^4.0.0"
+    tinyglobby: "npm:^0.2.14"
+    undici: "npm:^8.0.0"
+    url-join: "npm:^5.0.0"
+  peerDependencies:
+    "@semantic-release/core": ">=1.0.0"
+  checksum: 10c0/de3aa0e53f86379e60f496b11a32e7031ba267272d3ca604c3da4966139de2729779c8cea66ddd25acac4e11f5259095a1d9b852a0bed87a3c12774fda3d2779
+  languageName: node
+  linkType: hard
+
 "@semantic-release/npm@npm:14.0.0-beta.3":
   version: 14.0.0-beta.3
   resolution: "@semantic-release/npm@npm:14.0.0-beta.3"
@@ -849,6 +883,31 @@ __metadata:
   peerDependencies:
     semantic-release: ">=20.1.0"
   checksum: 10c0/b75c844fe4b93ab519b6a97a2d60fbae2573aacc20ebb4489fb1f874763cd0a6f7266d99832397dfaca480cee02ef44d49103bae415f6f72171645ea8cd4756a
+  languageName: node
+  linkType: hard
+
+"@semantic-release/npm@npm:^14.0.0":
+  version: 14.0.1
+  resolution: "@semantic-release/npm@npm:14.0.1"
+  dependencies:
+    "@actions/core": "npm:^3.0.0"
+    "@semantic-release/error": "npm:^4.0.0"
+    aggregate-error: "npm:^5.0.0"
+    env-ci: "npm:^11.2.0"
+    execa: "npm:^10.0.0"
+    fs-extra: "npm:^11.0.0"
+    lodash-es: "npm:^4.17.21"
+    nerf-dart: "npm:^1.0.0"
+    normalize-url: "npm:^9.0.0"
+    npm: "npm:^12.2.1"
+    rc: "npm:^1.2.8"
+    read-pkg: "npm:^10.0.0"
+    registry-auth-token: "npm:^5.0.0"
+    semver: "npm:^7.1.2"
+    tempy: "npm:^3.0.0"
+  peerDependencies:
+    "@semantic-release/core": ">=1.0.0"
+  checksum: 10c0/4698b7f64f92fa2fb75fc4663f24acb56bf382dcad44b35e72b650da90c6bbaab5cb5527a3c77cc0d5d7e7ca9151b8d2fc3bdc2b5deb9103d250b96559e8a89a
   languageName: node
   linkType: hard
 
@@ -895,9 +954,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@semantic-release/release-notes-generator@npm:^15.0.0-beta.3":
-  version: 15.0.0-beta.4
-  resolution: "@semantic-release/release-notes-generator@npm:15.0.0-beta.4"
+"@semantic-release/release-notes-generator@npm:^15.0.0":
+  version: 15.0.1
+  resolution: "@semantic-release/release-notes-generator@npm:15.0.1"
   dependencies:
     conventional-changelog-angular: "npm:^9.0.0"
     conventional-changelog-conventionalcommits: "npm:^10.0.0"
@@ -907,10 +966,10 @@ __metadata:
     debug: "npm:^4.0.0"
     import-from-esm: "npm:^2.0.0"
     lodash-es: "npm:^4.17.21"
-    read-package-up: "npm:^11.0.0"
+    read-package-up: "npm:^12.0.0"
   peerDependencies:
-    semantic-release: ">=20.1.0"
-  checksum: 10c0/408c72edaf720a97b8329e1137632798ec05ebef4e4efe4c9f0ed3919bbc10b6abcf84c266f5ca213570b0d5a003cd3571d65aa2aa671c8433b392591845f1a8
+    "@semantic-release/core": ">=1.0.0"
+  checksum: 10c0/c1343a8de6ad00986895ad6c805b3a32824d96cbfaaca127e1c4b050376d93494c04e86ba0853476c5a588eea0c0335cfadb1c3953b19462d901f7cca74755c3
   languageName: node
   linkType: hard
 
@@ -1193,13 +1252,6 @@ __metadata:
   version: 9.0.0
   resolution: "agent-base@npm:9.0.0"
   checksum: 10c0/0274cd9a2a0ee78e3fbe0e80e7e0c41df27102466f7f7b3a67c045bb4c00fc517ce0496de3045b55f5eeec1a0e77d9d0a9b9320b0362bfe61e0c9e6d7ebaee76
-  languageName: node
-  linkType: hard
-
-"agent-base@npm:^7.1.0, agent-base@npm:^7.1.2":
-  version: 7.1.4
-  resolution: "agent-base@npm:7.1.4"
-  checksum: 10c0/c2c9ab7599692d594b6a161559ada307b7a624fa4c7b03e3afdb5a5e31cd0e53269115b620fcab024c5ac6a6f37fa5eb2e004f076ad30f5f7e6b8b671f7b35fe
   languageName: node
   linkType: hard
 
@@ -1763,7 +1815,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"debug@npm:4, debug@npm:^4.0.0, debug@npm:^4.3.4, debug@npm:^4.4.3":
+"debug@npm:^4.0.0, debug@npm:^4.3.4, debug@npm:^4.4.3":
   version: 4.4.3
   resolution: "debug@npm:4.4.3"
   dependencies:
@@ -2232,7 +2284,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hosted-git-info@npm:^10.1.0, hosted-git-info@npm:^10.1.1":
+"hosted-git-info@npm:^10.0.0, hosted-git-info@npm:^10.1.0, hosted-git-info@npm:^10.1.1":
   version: 10.1.1
   resolution: "hosted-git-info@npm:10.1.1"
   dependencies:
@@ -2266,16 +2318,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"http-proxy-agent@npm:^7.0.0":
-  version: 7.0.2
-  resolution: "http-proxy-agent@npm:7.0.2"
-  dependencies:
-    agent-base: "npm:^7.1.0"
-    debug: "npm:^4.3.4"
-  checksum: 10c0/4207b06a4580fb85dd6dff521f0abf6db517489e70863dca1a0291daa7f2d3d2d6015a57bd702af068ea5cf9f1f6ff72314f5f5b4228d299c0904135d2aef921
-  languageName: node
-  linkType: hard
-
 "http-proxy-agent@npm:^9.0.0":
   version: 9.1.0
   resolution: "http-proxy-agent@npm:9.1.0"
@@ -2284,16 +2326,6 @@ __metadata:
     debug: "npm:^4.3.4"
     proxy-agent-negotiate: "npm:1.1.0"
   checksum: 10c0/1dff8eaef76b154545c1a7492fa01305dda393efba53d894f5fc45992d711fa4036bdc64a61e0bc76bb7531513a4f8ddcccdf81d1476ddcc9cbf621735d397e4
-  languageName: node
-  linkType: hard
-
-"https-proxy-agent@npm:^7.0.0":
-  version: 7.0.6
-  resolution: "https-proxy-agent@npm:7.0.6"
-  dependencies:
-    agent-base: "npm:^7.1.2"
-    debug: "npm:4"
-  checksum: 10c0/f729219bc735edb621fa30e6e84e60ee5d00802b8247aac0d7b79b0bd6d4b3294737a337b93b86a0bd9e68099d031858a39260c976dc14cdbba238ba1f8779ac
   languageName: node
   linkType: hard
 
@@ -3930,14 +3962,14 @@ __metadata:
   linkType: hard
 
 "semantic-release@npm:^26.0.1":
-  version: 26.0.1
-  resolution: "semantic-release@npm:26.0.1"
+  version: 26.0.3
+  resolution: "semantic-release@npm:26.0.3"
   dependencies:
-    "@semantic-release/commit-analyzer": "npm:^14.0.0-beta.4"
-    "@semantic-release/core": "npm:^1.0.0-beta.13"
-    "@semantic-release/github": "npm:^12.0.0"
-    "@semantic-release/npm": "npm:^14.0.0-beta.2"
-    "@semantic-release/release-notes-generator": "npm:^15.0.0-beta.3"
+    "@semantic-release/commit-analyzer": "npm:^14.0.0"
+    "@semantic-release/core": "npm:^1.0.0"
+    "@semantic-release/github": "npm:^13.0.0"
+    "@semantic-release/npm": "npm:^14.0.0"
+    "@semantic-release/release-notes-generator": "npm:^15.0.0"
     debug: "npm:^4.0.0"
     execa: "npm:^10.0.0"
     find-versions: "npm:^6.0.0"
@@ -3948,7 +3980,7 @@ __metadata:
     yargs: "npm:^18.0.0"
   bin:
     semantic-release: bin/semantic-release.js
-  checksum: 10c0/e67275c662adc0009921332e7d58adc85525990c54caf518937ea559cad8684bc500fc907cfbf24e1aad679706e6eea494c3029f1b000c925f9ca71c39cd5edc
+  checksum: 10c0/68b981e37541ba52db3b93dd47d47a71f14cf69dc979a415616cab763216732e9f1f248c586da467a7e31680c1ce6e9022f05760227d387370f5fb36781e9990
   languageName: node
   linkType: hard
 
@@ -4616,6 +4648,13 @@ __metadata:
   version: 7.30.2
   resolution: "undici@npm:7.30.2"
   checksum: 10c0/806e17f14fb49d2b63be314cf2be68efbe105469118b366d19a3cb6fd6686089220c74c1e8e947e6b337a16ff434c10c3860f3e637db314381c4ce8c071c3daf
+  languageName: node
+  linkType: hard
+
+"undici@npm:^8.0.0":
+  version: 8.14.1
+  resolution: "undici@npm:8.14.1"
+  checksum: 10c0/ce604ad22d8387b49a97d4e264f7ced1ec8468129baed6da7a9787ee5c90738726d6f14cfc70b983e23c4911df9c6b2f5b4a321ee85520598c0f755e01692d76
   languageName: node
   linkType: hard
 
